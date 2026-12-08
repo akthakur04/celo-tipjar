@@ -1,0 +1,21 @@
+{
+  "name": "celo-tipjar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Celo dApp POC: an on-chain tip jar with messages",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:celoSepolia": "hardhat run scripts/deploy.js --network celoSepolia",
+    "deploy:celo": "hardhat run scripts/deploy.js --network celo",
+    "frontend": "npx --yes http-server frontend -p 5173 -c-1",
+    "seed:local": "hardhat run scripts/seed-local.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.6.1",
+    "hardhat": "^2.30.0"
+  }
+}
